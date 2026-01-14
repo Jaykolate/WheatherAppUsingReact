@@ -1,0 +1,19 @@
+.search-box {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  margin-bottom: 30px;
+}
+
+.search-box form {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.error-msg {
+  margin-top: 10px;
+  font-size: 14px;
+  text-align: center;
+}
